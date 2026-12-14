@@ -142,7 +142,7 @@ python mingshi.py
 mingshi.py             主程序，Python 3.8+ / tkinter
 mingshi.ico            程序与快捷方式图标
 screenshots/           README 配图
-docs/用户手册.pdf      15 页使用手册
+docs/用户手册.pdf      16 页使用手册
 README.md              本文件
 ```
 
